@@ -1,0 +1,1020 @@
+#deck:Spanish 1000 Words
+#notetype:Basic (and reversed card)
+
+como,as
+yo,I
+su,his
+que,that
+era,was
+para,for
+en,on
+son,are
+con,with
+ellos/ellas,they
+ser/estar,to be
+en,at
+uno,one
+tener,to have
+este,this
+desde,from
+por,by
+caliente,hot
+palabra,word
+pero,but
+algunos,some
+es,is
+lo,it
+usted,you
+o,or
+tenido,had
+la,the
+de,of
+a,to
+y,and
+un,a
+en,in
+nosotros,we
+lata,a can
+fuera,out
+otros,other
+eran,were
+que,which
+hacer,to do
+su,their
+tiempo,time
+si,if
+dicho,said
+un,an
+cada,each
+decir,to tell
+hace,does
+conjunto,set/joint/combined
+tres,three
+querer,to want
+aire,air
+jugar,to play
+pequeño,small
+fin,end
+poner,to put
+casa,home
+leer,to read
+mano,hand
+puerto,port
+grande,big
+deletrear,spell
+añadir,to add
+incluso,even
+tierra,land
+debe,must
+alto,high
+tal,such
+seguir,to follow
+acto,act
+preguntar,to ask
+hombres,men
+cambiar,to change
+se fue,went
+luz,light
+tipo,kind
+casa,house
+imagen,picture
+intentar,to try
+nosotros,us
+de nuevo,again
+animal,animal
+punto,point
+madre,mother
+mundo,world
+cerca,near
+construir,to build
+auto,self
+tierra,earth
+padre,father
+él,he
+qué,what
+lo hará,will
+cómo,how
+así,like this
+aquí,here
+por qué,why
+cualquier,any
+nuevo,new
+trabajar,to work
+parte,part
+tomar,to take
+conseguir,to get
+lugar,place
+hecho,made
+vivir,to live
+donde,where
+después,after
+poco,little
+después,after
+espalda,back
+poco,little
+sólo,only
+ronda,round
+hombre,man
+año,year
+vino,came
+enseñar,to show
+cada,every
+buena,good
+me,me
+dar,to give
+nuestro,our
+bajo,under
+nombre,name
+muy,very
+a través de,through
+sólo,just
+forma,form
+frase,sentence
+genial,great
+pensar,to think
+decir,to say
+ayudar,help
+bajo,low
+línea,line
+ser distinto,differ
+girar,to turn
+causa,cause
+mucho,much
+significar,to mean
+antes,before
+movimiento,movement
+derecho,right
+niño,boy
+viejo,old
+demasiado,too
+misma,same
+ella,she
+todo,all
+hay,there is/are
+cuando,when
+hasta,up
+usar,to use
+su,your
+camino,way
+acerca,about
+muchos,many
+entonces,then
+ellos,them
+escribir,to write
+haría,would
+como,like
+así,so
+éstos,these
+su,her
+largo,long
+hacer,to make
+cosa,thing
+ver,to see
+él,him
+dos,two
+tiene,has
+buscar,to look for
+más,more
+día,day
+podía,could
+ir,to go
+venir,to come
+hizo,did
+número,number
+sonar,sound
+no,no
+más,most
+personas,people
+mi,my
+sobre,over
+saber,to know
+agua,water
+que,than
+llamada,a call
+primero,first
+que,who
+puede,may
+abajo,down
+lado,side
+estado,been
+ahora,now
+encontrar,to find
+cabeza,head
+de pie,stand
+propio,my own
+página,page
+debería,should
+país,country
+encontrado,found
+respuesta,answer
+colegio,school
+crecer,to grow
+estudiar,to study
+todavía,still
+aprender,to learn
+planta,plant
+cubrir ,to cover
+comida,food
+sol,sun
+cuatro,four
+entre,between
+estado,state
+mantener,to keep
+ojo,eye
+nunca,never
+último,last
+dejar,to let
+pensado,thought
+ciudad,city
+árbol,tree
+cruzar,to cross
+granja,farm
+duro,hard
+inicio,start
+podría,might
+historia,story
+vi,saw
+hasta ahora,so far
+mar,sea
+dibujar,draw
+izquierda,left
+tarde,late
+correr,to run
+no,don´t
+mientras,while
+la prensa,the press
+cerrar,to close
+noche,night
+real,real
+vida,life
+pocos,few
+norte,north
+libro,book
+llevar,to carry
+tomó,took
+ciencia,science
+comer,to eat
+habitación,room
+amigo,friend
+comenzó,began
+idea,idea
+peces,fish
+montaña,mountain
+parar,to stop
+una vez,once
+base de,base of
+escuchar,to hear
+caballo,horse
+cortar,to cut
+seguro,sure
+ver,to watch
+colores,color
+cara,face
+madera,wood
+principal,main
+abrir,to open
+parecer,to seem
+juntos,together
+próximo,next
+blanco,white
+niños,children
+comenzar,to begin
+conseguido,got
+caminar,to walk
+ejemplo,example
+aliviar,to ease
+papel,paper
+grupo,group
+siempre,always
+música,music
+los,those
+ambos,both
+marcar,to mark
+amenudo,often
+carta,letter
+hasta,until
+milla,mile
+río,river
+coche,car
+pies,feet
+cuidar,to take care
+segundo,second
+suficiente,enough
+llano,plain
+chica,girl
+habitual,usual
+joven,young
+listo,ready
+por encima de,above
+alguna,ever
+rojo,red
+lista,list
+aunque,though
+sentir,to feel
+to chat,charlar
+bird,pájaro
+pronto,soon
+cuerpo,body
+perro,dog
+familia,family
+directa,direct
+plantear,to pose
+dejar,to leave
+canción,song
+medir,measure
+puerta,door
+producto,product
+negro,black
+corto,short
+numeral,numeral
+clase,class
+viento,wind
+pregunta,question
+suceder,to happen
+completo,complete
+barco,ship
+zona,area
+medio,half
+roca,rock
+ordenar,to order
+fuego,fire
+sur,south
+problema,problem
+pieza,piece
+dicho,told
+sabía,knew
+pasar,to pass
+desde,since
+cima,top
+medir,to measure
+cima,top
+todo,whole
+rey,king
+calle,street
+pulgadas,inch
+multiplicar,to multiply
+nada,nothing
+curso,course
+quedarse,to stay
+rueda,wheel
+completo,full
+fuerza,force
+azul,blue
+objeto,object
+decidir,to decide
+superficie,surface
+profunda,deep
+luna,moon
+isla,island
+pie,foot
+sistema,system
+ocupado,busy
+prueba,test
+registrar,to record
+bote,boat
+común,common
+oro,gold
+posible,possible
+plano,flat
+lugar,place
+seco,dry
+maravilla,wonder
+risa,laugh
+mil,thousand
+hace,ago
+corrió,ran
+comprobar,to check
+juego,game
+forma,shape
+equiparar,to equate
+señorita,Miss
+traído,brought
+calor,heat
+nieve,snow
+neumáticos,tire
+traer,to bring
+sí,yes
+distante,distant
+llenar,to fill
+al este,to the east
+pintar,to paint
+idioma,language
+entre,among
+unidad,unit
+potencia,power
+ciudad,town
+fina,fine
+cierto,certain
+volar,to fly
+caer,to fall
+conducir,to lead
+llorar,to cry
+oscuro,dark
+máquina,machine
+nota,note
+esperar,to wait
+plan de,plan
+figura,figure
+estrella,star
+caja,box
+sustantivo,noun
+campo,field
+resto de,the rest of
+correcta,correct
+capaz,able
+libra,pound
+hecho,done
+belleza,beauty
+conducir,to drive
+destacado,stood
+contener,to contain
+delante,front
+enseñar,to teach
+semana,week
+final,final
+dio,gave
+verde,green
+rápido,quick
+desarrollar,to develop
+océano,ocean
+caliente,warm
+libre,free
+minuto,minute
+fuerte,strong
+especial,special
+mente,mind
+detrás,behind
+claro,clear
+cola,tail
+producir,to produce
+hecho,fact
+espacio,space
+oído,heard
+mejor,best
+verdadero,true
+durante,during
+cien,hundred
+cinco,five
+recordar,to remember
+paso,step
+temprana,early
+mantener,to hold
+oeste,west
+suelo,floor (ground)
+interés,interest
+llegar,to reach/arrive
+rápido,fast
+verbo,verb
+cantar,to sing
+escuchar,to listen
+seis,six
+mesa,table
+viajes,travels
+menos,less
+mañana,morning
+diez,ten
+sencilla,simple
+varios,several
+vocal,vowel
+hacia,toward
+guerra,war
+sentar,to lay
+contra,against
+patrón,pattern
+lenta,slow
+centro,center
+amar,to love
+persona,person
+dinero,money
+servir,to serve
+aparecer,to appear
+carretera,road
+mapa,map
+lluvia,rain
+regla,rule
+gobernar,to govern
+halar,to pull
+frío,cold
+darse cuenta,to notice
+voz,voice
+no lo hará,won´t
+silla,chair
+peligro,danger
+fruta,fruit
+rica,rich
+grueso,thick
+soldado,soldier
+proceso,process
+operar,to operate
+práctica,practice
+separada,separate
+difícil,difficult
+médico,doctor
+por favor,please
+proteger,to protect
+mediodía,noon
+de cultivos,crop
+moderno,modern
+elemento,element
+estudiante,student
+esquina,corner
+fiesta,party
+suministro,supply
+de quién,whose
+localizar,to locate
+anillo,ring
+carácter,character
+insecto,insect
+capturado,caught
+período,period
+indicar,to indicate
+radio,radio
+habló,spoke
+átomo,atom
+humana,human
+historia,history
+efecto,effect
+eléctrica,electric
+esperar,to expect
+hueso,bone
+ferrocarril,rail
+imaginar,to imagine
+proporcionar,to provide
+acordar,to agree
+por tanto,thus/so
+suave,gentle
+mujer,woman
+capitán,captain
+adivinar,to guess
+necesario,necessary
+afilado,sharp
+ala,wing
+crear,to create
+vecino,neighbor
+lavar,to wash
+bate,bat
+más bien,rather
+multitud,crowd
+maíz,corn
+comparar,to compare
+poema,poem
+cadena,string
+campana,bell
+depender,to depend
+carne,meat
+frotar,to rub
+tubo,tube
+famoso,famous
+dólar,dollar
+corriente,stream
+miedo,fear
+vista,sight
+delgado,thin
+triángulo,triangle
+planeta,planet
+prisa,hurry
+jefe,chief
+colonia,colony
+reloj,clock
+mina,mine
+empate,tie (a game)
+entrar,to enter
+importante,major
+fresco,fresh
+búsqueda,search
+enviar,to send
+amarillo,yellow
+pistola,gun
+permitir,to allow
+imprimir,to print
+muerto,dead
+mancha,spot
+desierto,desert
+un traje,a suit
+actual,current (in the moment)
+ascensor,lift
+rosa,rose
+llegar,to arrive
+master,master
+pista,track
+padre,parent
+orilla,shore
+división,division
+hoja,sheet
+sustancia,substance
+favorecer,to favor
+conectar,to connect
+mensaje,message
+pasar,to spend
+acorde,chord
+gordo,fat
+contento,glad
+originales,orginial
+compartir,to share
+estación,station
+papá,dad
+pan,bread
+cobrar,to charge (money)
+adecuada,proper (hint: adequate)
+bar,barra
+(an) offer,oferta
+segmento,segment
+esclavo,slave
+pato,duck
+instantánea,instant
+mercado,market
+grado,degree
+poblar,to populate
+pollito,chick
+querido,dear
+enemigo,enemy
+responder,to reply
+bebida,drink
+ocurrir,to occur
+to support,apoyar
+(a) speech,discurso
+naturaleza,nature
+alcance,range
+vapor,steam
+movimiento,motion
+camino,path
+camino,path
+líquido,liquid
+significado,meant
+dientes,teeth
+concha,shell
+cuello,neck
+oxígeno,oxygen
+azúcar,sugar
+muerte,death
+bastante,pretty much/almost
+habilidad,skill
+mujeres,women
+temporada,season
+solución,solution
+imán,magnet
+plata,silver
+gracias,thanks
+rama,branch
+partido,match
+sufijo,suffix
+especialmente,especially
+higo,fig
+miedo,afraid
+enorme,huge
+hermana,sister
+acero,steel
+discutir,discuss
+adelante,forward
+similar,similar
+guiar,to guide
+experiencia,experience
+puntuación,score
+manzana,apple
+comprado,bought
+llevado,led
+pitch,pitch
+abrigo,coat
+masa,mass
+tarjeta,card
+banda,band
+cuerda,rope
+deslizamiento,slip
+ganar,to win
+soñar,to dream
+noche,evening
+condición,condition
+pienso,feed (for animals)
+herramienta,tool
+totales,total
+básico,basic
+olor,smell
+valle,valley
+ni,nor
+doble,double
+asiento,seat
+continuar,to continue
+bloque,block
+tabla,chart
+sombrero,hat
+vender,to sell
+éxito,success
+empresa,company (a business)
+restar,to subtract
+evento,event
+particular,particular
+acuerdo,deal
+nadar,to swim
+plazo,term
+opuesta,opposite
+esposa/mujer,wife
+zapato,shoe
+hombro,shoulder
+propagación,spread
+organizar,to arrange
+campamento,camp
+inventar,to invent
+algodón,cotton
+nacido,born
+determinar,to determine
+nueve,nine
+camión,truck
+ruido,noise
+nivel,level
+oportunidad,chance
+reunir,to gather
+tramo,stretch
+lanzar,to throw
+brillo,shine
+propiedad,property
+columna,column
+molécula,molecule
+seleccionar,to select
+mal,wrong
+gris,gray
+repita,repeat
+exigir,to require
+amplio,broad/wide
+preparar,to prepare
+sal,salt
+nariz,nose
+plurales,plural
+cólera,anger
+reclamación,claim
+continente,continent
+once,11
+doce,12
+trece,13
+catorce,14
+quince,15
+dieciséis,16
+diecisiete,17
+dieciocho,18
+diecinueve,19
+viente,20
+veintiuno,21
+veintidós,22
+veintitrés,23
+treinta,30
+treinta y uno,31
+cuarenta,40
+cuarenta y dos,42
+cincuenta,50
+cincuenta y cinco,55
+sesenta,60
+sesenta y nueve,69
+setenta,70
+setenta y siete,77
+ochenta,80
+ochenta y cuatro,84
+noventa,90
+noventa y tres,93
+cien,100
+comerciar,to trade
+melodía,melody
+viaje,trip
+oficina,office
+recibir,to receive
+fila,row
+boca,mouth
+exacta,exact
+símbolo,symbol
+morir,to die
+menos,least
+problema,trouble
+gritar,to shout
+excepto,except
+escribió,wrote
+semilla,seed
+tona,tone
+unir,to join
+sugerir,to suggest
+limpia,clean
+rotura,a break (fracture)
+dama,lady
+patio,patio
+aumentar,to rise
+mal,bad
+golpear,to hit
+aceite,oil
+sangre,blood
+tocar,touch
+creció,grew
+ciento,cent
+mezclar,to mix
+equipo,team
+alambre,wire
+costo,cost
+perdido,lost
+marrón,brown
+desgaste,wear
+jardín,garden
+igual,equal
+enviado,sent
+elegir,to choose
+cayó,fell
+encajar,to fit
+fluir,to flow
+justo,fair
+banco,bank
+recoger,to collect
+guardar,to save
+el control,control
+decimal,decimal
+oído,ear
+demás,else
+bastante,quite
+romper,to break
+caso,case
+medio,middle
+matar,to kill
+hijo,son
+lago,lake
+momento,moment
+escala,scale
+fuerte,loud
+primavera,spring
+observar,to observe
+niño,child
+recta,straight
+consonante,consonant
+nación,nation
+diccionario,dictionary
+leche,milk
+velocidad,speed
+método,method
+órgano,organ
+pagar,to pay
+edad,age
+sección,section
+vestido,dress
+nube,cloud
+sorpresa,surprise
+callado,quiet
+piedra,stone
+pequeño,tiny
+ascenso,climb
+fresco,cool
+diseño,design
+pobre,poor
+mucho,lot
+experimento,experiment
+inferior,bottom
+clave,key
+hierro,iron
+sola,single
+palillo,stick
+veinte,twenty
+piel,skin
+sonrisa,smile
+pliegue,crease
+agujero,hole
+saltar,to jump
+bebé,baby
+ocho,eight
+pueblo,village
+reunirse,to meet
+raíz,root
+comprar,to buy
+aumentar,to raise
+resolver,to solve
+de metal,metal
+si,whether
+empujar,to push
+siete,seven
+párrafo,paragraph
+tercero,third
+deberá,shall
+en espera,held
+pelo,hair
+describir,to describe
+cocinar,to cook
+piso,floor (of a building)
+ya sea,either
+resultado,result
+quemar,to burn
+colina,hill
+seguro,safe
+gato,cat
+siglo,century
+considerar,to consider
+tipo,type
+ley,law
+costa,coast
+copiar,to copy
+frase,phrase
+silencio,silent
+alto,tall
+arena,sand
+suelo,soil
+rollo,roll
+temperatura,temperature
+dedo,finger
+industria,industry
+valor,value
+luchar,to fight
+mentira,lie
+batir,to beat/shake
+excitar,to excite
+naturales,natural
+vista,view
+sentido,sense
+de captial,captial
+energía,energy
+caza,hunt
+probable,probable
+cama,bed
+hermano,brother
+huevo,egg
+paseo,a walk
+celular,cell
+creer,to believe
+quizás,perhaps
+recoger,to pick
+repentina,sudden
+contar,to count
+plaza,square
+razón,reason
+longitud,length
+representar,to represent
+arte,art
+sujeto,subject
+región,region
+tamaño,size
+variar,to vary
+resolver,to settle/resolve
+hablar,to speak
+peso,weight
+general,general
+hielo,ice
+materia,matter
+círculo,circle
+par,pair
+incluir,to include
+dividir,to divide
+sílaba,syllable
+sentido,felt
+gran,grand
+bola,ball
+aún,yet
+ola,wave
+tirar,to drop
+corazón,heart
+yo soy/estoy,I am
+presente,present
+pesada,heavy
+danza,dance
+motor,engine
+brazo,arm
+amplio,wide
+vela,sail
+materiales,material
+facción,fraction
+bosque,forest
+sentarse,sit
+carrera,race
+ventana,window
+tienda,a shop
+verano,summer
+tren,train
+sueño,sleep
+demostrar,to prove
+solitario,lone
+pierna,leg
+ejercicio,exercise
+pared,wall
+coger,to catch
+mount,monte
+desear,to wish
+cielo,sky
+bordo,board
+alegría,joy
+invierno,winter
+escrito,written
+salvaje,wild
+instrumento,instrument
+guardado,kept
+vidrio,glass
+hierba,grass
+vaca,cow
+trabajo,job
+borde,edge
+signo,sign
+visitar,to visit
+pasado,past
+suave,soft
+suave,soft
+diversión,fun
+brillante,bright
+gas,gas
+tiempo,weather
+mes,month
+millones,million
+soportar,to bear
+acabar,to finish
+feliz,happy
+tener esperanza,to have hope
+flor,flower
+llevar puesto,to wear
+extraño,strange
+ido,gone
