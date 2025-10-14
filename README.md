@@ -11,3 +11,4 @@ Create addon file:
 ```
 zip -r AddReversedWhenLearned.ankiaddon __init__.py manifest.json
 ```
+

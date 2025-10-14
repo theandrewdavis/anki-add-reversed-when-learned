@@ -2,9 +2,9 @@ from aqt import mw
 from aqt.qt import QAction, qconnect
 from aqt import gui_hooks
 
-target_deck_name = "Spanish 1000 Words"
-target_model_name = "Basic (and reversed card)"
-target_interval = 30
+forward_deck_name = "Spanish to English"
+reverse_deck_name = "English to Spanish"
+target_interval = 10
 
 def update_deck(collection=None):
 
@@ -24,94 +24,88 @@ def update_deck(collection=None):
 
     collection = collection or mw.col
 
+    # Find the forward and reverse decks. Note that all cards (forward and
+    # reverse) start in the forward deck and are moved to the reverse deck as
+    # they mature
+
+    forward_deck_id = None
+    reverse_deck_id = None
+    ok_decks = set()
+
     for deck_name_id in collection.decks.all_names_and_ids():
-        if deck_name_id.name != target_deck_name:
-            print(f'Skipping deck "{deck_name_id.name}"')
+        if deck_name_id.name == forward_deck_name:
+            forward_deck_id = deck_name_id.id
+        elif deck_name_id.name == reverse_deck_name:
+            reverse_deck_id = deck_name_id.id
+        else:
             continue
 
-        # Check that all cards in the deck use a model named
-        # "Basic (and reversed card)" that has two templates
+        print(f'Found deck "{deck_name_id.name}"')
 
-        model_ids = collection.db.list(
-            """
-            SELECT DISTINCT notes.mid
-            FROM cards
-            JOIN notes ON cards.nid = notes.id
-            WHERE cards.did = ?
-            """,
-            deck_name_id.id
-        )
+    if forward_deck_id is None:
+        print(f'Deck "{forward_deck_name}" not found')
+        return
 
-        if len(model_ids) != 1:
-            print(f'Deck uses {len(model_ids)}, expected 1')
-            continue
+    # Create the reverse deck if it doesn't exist
 
-        model = collection.models.get(model_ids[0])
-        if model["name"] != target_model_name:
-            print((f'Deck uses model named "{model["name"]}", '
-                   f'expected "{target_model_name}"'
-                 ))
-            continue
+    if reverse_deck_id is None:
+        print(f'Creating deck {reverse_deck_name}')
+        reverse_deck_id = collection.decks.id(reverse_deck_name)
 
-        templates = model.get("tmpls", [])
-        if len(templates) != 2:
-            print((f'Model {target_deck_name} has {len(templates)} templates, '
-                   f'expected 2'
-                 ))
-            continue
+    # Suspend all reverse cards in the forward deck
 
-        # Find each pair of cards in the deck that are associated with the same
-        # note
+    suspend_cards = collection.db.all(
+        """
+        SELECT cards.id
+        FROM notes
+        JOIN cards ON cards.nid = notes.id
+                  AND cards.did = ?
+                  AND cards.ord = 1
+                  AND cards.queue != -1
+        """,
+        forward_deck_id
+    )
 
-        card_info = collection.db.all(
-            """
-            SELECT card1.type, card1.ivl, card2.id, notes.flds
-            FROM notes
-            JOIN cards card1 ON card1.nid = notes.id
-                            AND card1.did = ?
-                            AND card1.ord = 0
-            JOIN cards card2 ON card2.nid = notes.id
-                            AND card2.did = ?
-                            AND card2.ord = 1
-            """,
-            deck_name_id.id,
-            deck_name_id.id
-        )
+    print(f'{len(suspend_cards)} cards to suspend')
 
-        # Card types:
-        #   0: new, card has never been studied
-        #   1: learning, the card will be due in minutes or hours
-        #   2: review, the card will be due in days
-        #   3: relearning, the card used to be in review but was failed
+    suspend_card_ids = [i[0] for i in suspend_cards]
+    if len(suspend_card_ids) > 0:
+        collection.sched.suspendCards(suspend_card_ids)
 
-        cards_to_suspend = []
-        cards_to_unsuspend = []
+    # Move mature reverse cards from the forward to the reverse deck
 
-        for card1_type, card1_interval, card2_id, fields in card_info:
-            values = (fields or "").split("\x1f")
-            if card1_type == 2 and card1_interval >= target_interval:
-                # print(f'Unsuspending: type {card1_type} value {values[0]}')
-                cards_to_unsuspend.append(card2_id)
-            elif card1_type == 3:
-                # print(f'Unsuspending: type {card1_type} value {values[0]}')
-                cards_to_unsuspend.append(card2_id)
-            else:
-                # print(f'  Suspending: type {card1_type} value {values[0]}')
-                cards_to_suspend.append(card2_id)
+    mature_cards = collection.db.all(
+        """
+        SELECT card2.id
+        FROM notes
+        JOIN cards card1 ON card1.nid = notes.id
+                        AND card1.did = ?
+                        AND card1.ord = 0
+                        AND card1.type = 2
+                        AND card1.ivl = ?
+        JOIN cards card2 ON card2.nid = notes.id
+                        AND card2.did = ?
+                        AND card2.ord = 1
+        """,
+        forward_deck_id,
+        target_interval,
+        forward_deck_id
+    )
 
-        print((f'Suspending {len(cards_to_suspend)} cards, unsuspending '
-               f'{len(cards_to_unsuspend)} cards'
-             ))
+    print(f'{len(mature_cards)} mature cards to move')
 
-        collection.sched.suspendCards(cards_to_suspend)
-        collection.sched.unsuspendCards(cards_to_unsuspend)
+    mature_card_ids = [i[0] for i in mature_cards]
+    if len(mature_card_ids) > 0:
+        collection.sched.unsuspendCards(mature_card_ids)
 
-        print((f'Suspended {len(cards_to_suspend)} cards, unsuspended '
-               f'{len(cards_to_unsuspend)} cards'
-             ))
+    for card_id in mature_card_ids:
+        # print(f'Getting card {card_id}')
+        card = collection.get_card(card_id)
+        card.did = reverse_deck_id
+        collection.update_card(card)
 
 def add_menu_item() -> None:
-    act = QAction(f'Update "{target_deck_name}"', mw)
+    act = QAction(f'Update "{reverse_deck_name}"', mw)
     qconnect(act.triggered, lambda: update_deck())
     mw.form.menuTools.addAction(act)
 

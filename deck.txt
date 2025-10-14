@@ -1,4 +1,4 @@
-#deck:Spanish 1000 Words
+#deck:Spanish to English
 #notetype:Basic (and reversed card)
 
 como,as
